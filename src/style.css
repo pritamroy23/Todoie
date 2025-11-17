@@ -1,0 +1,25 @@
+.main-container {
+    width: 300px;
+    padding : 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.todo-items {
+    display: flex;
+    flex-direction: column;
+
+}
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+}
+
+.todo-btn {
+    width: 100%;
+}
+
+
+
+
+
+
