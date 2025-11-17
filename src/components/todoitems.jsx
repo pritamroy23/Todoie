@@ -4,7 +4,7 @@ const Todoitems = () => {
         <li className="todo-item">
             <span>
                 <input type="checkbox" />
-                <span>eat</span>
+                <span className ="todo-item-text">eat</span>
             </span>
             <p>...</p>
         </li>
