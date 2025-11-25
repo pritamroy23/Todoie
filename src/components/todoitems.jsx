@@ -1,10 +1,10 @@
 
-const Todoitems = () => {
+const Todoitems = (props) => {
     return(
         <li className="todo-item">
             <span>
-                <input type="checkbox" />
-                <span className ="todo-item-text">eat</span>
+                { props.completed ? <></> : <input type="checkbox" />}   {/*Conditional rendering of checkbox*/}
+                <span className ="todo-item-text">{props.text}</span>
             </span>
             <p>...</p>
         </li>
